@@ -1,0 +1,456 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --color-accent: #b13be4;
+  --color-accent-2: #e35b08;
+  --color-accent-3: #23e924;
+  --color-accent-warm: #e6650a;
+  --color-accent-soft: #ede4f0;
+  --color-accent-2-soft: #f2e8e3;
+  --color-accent-3-soft: #e3f1e3;
+  --color-accent-warm-soft: #f2e9e3;
+
+  --color-bg: #fafbfc;
+  --color-bg-2: #f3f5f7;
+  --color-bg-white: #ffffff;
+  --color-bg-rgb: 250, 251, 252;
+  --color-bg-white-rgb: 255, 255, 255;
+
+  --color-surface: rgba(0,0,0,0.015);
+  --color-surface-hover: rgba(0,0,0,0.03);
+
+  --color-text: #1a1d23;
+  --color-text-secondary: #4b5563;
+  --color-text-muted: #9ca3af;
+
+  --color-border: #e8eaed;
+  --color-border-light: #f1f3f5;
+
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --shadow-xs: 0 1px 2px rgba(0,0,0,0.03);
+  --shadow-sm: 0 1px 4px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.03);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.06), 0 2px 4px rgba(0,0,0,0.03);
+  --shadow-lg: 0 12px 32px rgba(0,0,0,0.08), 0 4px 8px rgba(0,0,0,0.03);
+  --shadow-xl: 0 20px 48px rgba(0,0,0,0.1), 0 8px 16px rgba(0,0,0,0.03);
+
+  --color-footer-bg: #1a1d23;
+  --color-footer-text: #e8eaed;
+  --color-footer-muted: #9ca3af;
+  --color-footer-link: #d1d5db;
+  --color-footer-border: rgba(255,255,255,0.08);
+  --color-footer-social-bg: rgba(255,255,255,0.06);
+  --color-footer-social-border: rgba(255,255,255,0.1);
+
+  --color-star: #f59e0b;
+  --color-success: #059669;
+  --color-badge: #dc2626;
+}
+
+/* Hero — clean editorial gradient */
+.hero {
+  background: linear-gradient(180deg, #ffffff 0%, #f3f5f7 100%);
+}
+
+.hero::before {
+  background: radial-gradient(ellipse at 60% 30%, rgba(177,59,228,0.04) 0%, transparent 55%);
+}
+
+.hero-badge {
+  border: 1px solid rgba(177,59,228,0.2);
+  background: var(--color-accent-soft);
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.hero-title {
+  letter-spacing: -1.5px;
+}
+
+/* Announcement Bar */
+.announcement-bar {
+  background: #1a1d23;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.announcement-bar strong {
+  color: var(--color-accent-warm);
+}
+
+/* Header — ultra-clean with subtle border */
+.site-header {
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.nav-link.active {
+  color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+
+/* Product Cards — crisp with refined hover */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-xs);
+  transition: all 0.3s cubic-bezier(.4,0,.2,1);
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(177,59,228,0.08), 0 6px 12px rgba(0,0,0,0.04);
+  border-color: rgba(177,59,228,0.15);
+}
+
+.card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body .btn-cta {
+  margin-top: auto;
+}
+
+.card-image-wrapper {
+  background: #f7f8fa;
+}
+
+/* Buttons */
+.btn-primary {
+  background: var(--color-accent);
+  box-shadow: 0 4px 14px rgba(177,59,228,0.2);
+  letter-spacing: 0.3px;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 6px 24px rgba(177,59,228,0.25);
+}
+
+.btn-cta {
+  background: var(--color-accent);
+  box-shadow: 0 2px 8px rgba(177,59,228,0.15);
+}
+
+.btn-cta:hover {
+  box-shadow: 0 4px 16px rgba(177,59,228,0.2);
+}
+
+.btn-outline {
+  border-color: var(--color-accent-2);
+  color: var(--color-accent-2);
+}
+
+.btn-outline:hover {
+  background: var(--color-accent-2-soft);
+}
+
+/* Section Titles — editorial style with subtle accent line */
+.section-title {
+  letter-spacing: -0.5px;
+}
+
+.section-header .section-title::after {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 3px;
+  background: var(--color-accent);
+  border-radius: 2px;
+  margin: 12px auto 0;
+}
+
+/* Categories — clean with accent-2 */
+.category-card {
+  box-shadow: var(--shadow-xs);
+  border: 1px solid var(--color-border);
+}
+
+.category-card:hover {
+  border-color: var(--color-accent-2);
+  box-shadow: 0 12px 28px rgba(227,91,8,0.08);
+}
+
+.category-icon {
+  background: var(--color-accent-2-soft);
+  color: var(--color-accent-2);
+}
+
+/* Newsletter — warm editorial feel */
+.newsletter-section {
+  background: var(--color-bg-2);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.newsletter-form button {
+  background: var(--color-accent-2);
+}
+
+.newsletter-form button:hover {
+  background: #cc5007;
+}
+
+.newsletter-form input:focus {
+  border-color: var(--color-accent-2);
+  box-shadow: 0 0 0 3px rgba(227,91,8,0.08);
+}
+
+/* FAQ Section */
+.faq-section {
+  background: var(--color-accent-2-soft);
+}
+
+.faq-item {
+  box-shadow: var(--shadow-xs);
+}
+
+.faq-item[open] {
+  border-color: var(--color-accent-2);
+}
+
+.faq-item[open] .faq-question::after {
+  color: var(--color-accent-2);
+}
+
+/* Testimonials */
+.testimonials-section {
+  background: var(--color-accent-3-soft);
+}
+
+.testimonial-card {
+  box-shadow: var(--shadow-xs);
+}
+
+.testimonial-card:hover {
+  box-shadow: 0 8px 24px rgba(35,233,36,0.06);
+}
+
+.testimonial-avatar {
+  background: var(--color-accent-3-soft);
+  color: #1ab31b;
+}
+
+/* Guide Section */
+.guide-card {
+  box-shadow: var(--shadow-xs);
+}
+
+.guide-card:hover {
+  border-color: var(--color-accent-warm);
+  box-shadow: 0 8px 24px rgba(230,101,10,0.08);
+}
+
+.guide-number {
+  background: var(--color-accent-warm);
+}
+
+/* Top Picks */
+.top-picks-section {
+  background: var(--color-accent-warm-soft);
+}
+
+.top-pick-item {
+  box-shadow: var(--shadow-xs);
+}
+
+.top-pick-item:hover {
+  border-color: var(--color-accent-warm);
+  box-shadow: 0 6px 20px rgba(230,101,10,0.08);
+}
+
+/* Stats Bar */
+.stats-section {
+  background: linear-gradient(135deg, var(--color-accent), #9333ea);
+}
+
+/* Comparison Table */
+.comparison-table {
+  box-shadow: var(--shadow-sm);
+}
+
+.comparison-table th {
+  background: var(--color-bg-2);
+}
+
+/* Trust Section */
+.trust-item svg {
+  color: var(--color-accent);
+}
+
+/* Filter Buttons */
+.filter-btn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.filter-btn.active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+/* Pagination */
+.page-btn:hover,
+.page-num:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.page-num.active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+/* Price History Section */
+.price-history-section {
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+
+.chart-bar {
+  background: linear-gradient(180deg, var(--color-accent-soft) 0%, var(--color-accent) 100%);
+}
+
+.chart-bar-current {
+  background: linear-gradient(180deg, #34d399 0%, var(--color-success) 100%);
+  box-shadow: 0 0 12px rgba(5,150,105,0.2);
+}
+
+/* User Reviews Section */
+.user-reviews-section {
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+
+.review-card {
+  background: var(--color-bg-2);
+  border: 1px solid var(--color-border-light);
+  transition: box-shadow 0.2s ease;
+}
+
+.review-card:hover {
+  box-shadow: var(--shadow-sm);
+}
+
+.review-avatar {
+  background: var(--color-accent);
+}
+
+/* Pros & Cons Widget */
+.pros-cons-widget {
+  background: var(--color-bg-2);
+  border: 1px solid var(--color-border);
+}
+
+/* Delivery Widget */
+.delivery-widget {
+  background: var(--color-bg-2);
+  border: 1px solid var(--color-border);
+}
+
+.delivery-widget svg {
+  color: var(--color-accent);
+}
+
+/* Social Proof Popup */
+.social-proof-popup {
+  box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+  border: 1px solid var(--color-border);
+}
+
+.popup-icon {
+  background: var(--color-success);
+}
+
+/* Banner Row */
+.banner-row-3 .banner-link {
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.banner-row-3 .banner-link:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+/* Brand Showcase */
+.brand-card {
+  box-shadow: var(--shadow-xs);
+}
+
+.brand-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.brand-initial {
+  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-2));
+}
+
+/* Trending */
+.trending-item {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.trending-item:hover {
+  box-shadow: var(--shadow-sm);
+}
+
+.trending-rank {
+  color: var(--color-accent);
+}
+
+/* Cookie Banner */
+.cookie-banner button {
+  background: var(--color-accent);
+}
+
+/* Search focus */
+.search-input:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(177,59,228,0.08);
+}
+
+/* Social links hover */
+.social-links a:hover {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+/* Decorative — subtle top border accent on cards for editorial feel */
+.product-card::before {
+  content: '';
+  display: block;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-accent), var(--color-accent-2), var(--color-accent-3));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.product-card:hover::before {
+  opacity: 1;
+}
+
+/* Decorative — subtle dot pattern on hero */
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: radial-gradient(circle, rgba(0,0,0,0.03) 1px, transparent 1px);
+  background-size: 24px 24px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
